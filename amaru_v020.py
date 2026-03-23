@@ -124,8 +124,7 @@ import numpy as np
 import glob,timeit
 import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
-#from ppxf import ppxf 
-from ppxf.ppxf import ppxf #if installed
+from ppxf import ppxf 
 import ppxf_util_al_lab_wv as util #modified and provided
 from astropy.table import Table
 import os
@@ -684,6 +683,7 @@ class amaru:
         if self.z>=0.0:
             self.lam_gal = lam_gal/(1+self.z)  # Compute approximate restframe wavelength
             self.fwhm_gals = fwhm_gal/(1+self.z)   # Adjust resolution in Angstrom
+            self.scale_factor = self.scale_factor * (1+self.z) #K-correction
             zck=0
         else:
             zck=1
