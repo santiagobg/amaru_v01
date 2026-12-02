@@ -12,9 +12,9 @@ pandas 2.3.1
 PyWavelets 1.8.0
 
 # Notes about versions:
-This is the first version of the code used in the publication (Bernal at al., 2026 A&A)
-We suggest contacting the developers and requesting the new version of AMARU (expected to be public
-in a few months) [e-mail: sbernal@das.uchile.cl]
+This is the first version of the code used in the publication (Bernal et al., 2026 A&A) [e-mail: sbernal@das.uchile.cl]
+For the latest version, we decided to create a new public repository called AMARU.
+News about updates to the code and  publications will be added here, but we will only update the code in the AMARU repository.
 
 # Notes about templates:
 For stellar, FeII, Balmer High Order, and Balmer Continuum, you need to download  
