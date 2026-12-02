@@ -1,3 +1,4 @@
+# Check Notes about versions before using the code
 # AMARU_v01
 Automatic Multiscale Analysis for Recommendation of AGN Models
 
